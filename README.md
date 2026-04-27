@@ -45,7 +45,7 @@ todo-manager/
 
 ```bash
 git clone https://github.com/tilakdalai/Python_Todo_list_maneger_CLI.git
-cd todo-manager
+cd Python_Todo_list_maneger_CLI
 ```
 
 ### 2. Run the Application
